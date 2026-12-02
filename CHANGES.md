@@ -1,5 +1,12 @@
 # Changelog
 
+**0.6.1** (2026-12-02)
+  * Declared the licence as an SPDX expression with `license-files` instead of the licence classifier; the build
+    requires `hatchling>=1.27`
+  * Each tox environment installs its Django version together with the package's dependencies and runs `uv pip check`
+    before the tests
+  * The CI lists its test jobs explicitly and gives each job its own uv cache key
+
 **0.6.0** (2026-11-18)
   * Removed `phase.contrib.rest_framework` and the extra `drf`: `phase` ships no code for API frameworks. Projects
     using `phase.contrib.rest_framework.exception_handler` copy the exception handler from "Refused actions" into
